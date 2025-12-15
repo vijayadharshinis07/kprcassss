@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Box Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 50px;
+        }
+        input[type="text"] {
+            padding: 10px;
+            width: 300px;
+            font-size: 16px;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Enter Your Text & Submit</h2>
+
+    <form action="https://formsubmit.co/live-demo" method="POST">
+        <!-- This is the text input box -->
+        <input 
+            type="text" 
+            name="searchText" 
+            placeholder="Type something here…" 
+            required
+        >
+
+        <!-- This is the submit button -->
+        <button type="submit">Submit</button>
+    </form>
+
+    <p>After submitting, you’ll receive whatever the user typed in your inbox (via Formsubmit).</p>
+
+</body>
+</html>
