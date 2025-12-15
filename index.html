@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Search Box Form</title>
+    <title>Getform Search Submission</title>
     <style>
         body {
             font-family: Arial, sans-serif;
             text-align: center;
-            padding: 50px;
+            padding: 40px;
         }
         input[type="text"] {
             padding: 10px;
@@ -24,22 +24,20 @@
 </head>
 <body>
 
-    <h2>Enter Your Text & Submit</h2>
+    <h2>Enter Something & Submit</h2>
 
-    <form action="https://formsubmit.co/live-demo" method="POST">
-        <!-- This is the text input box -->
+    <!-- Form that sends input to your Getform endpoint -->
+    <form action="https://getform.io/f/adrkrwqa" method="POST">
         <input 
             type="text" 
-            name="searchText" 
-            placeholder="Type something here…" 
+            name="searchInput" 
+            placeholder="Type something…" 
             required
         >
-
-        <!-- This is the submit button -->
         <button type="submit">Submit</button>
     </form>
 
-    <p>After submitting, you’ll receive whatever the user typed in your inbox (via Formsubmit).</p>
+    <p>Your input will be collected by Getform!</p>
 
 </body>
 </html>
